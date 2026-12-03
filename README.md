@@ -1,16 +1,16 @@
 <div align="center">
 <pre>
-                  ██╗   ██╗ █████╗ ███████╗██╗  ██╗
-                  ╚██╗ ██╔╝██╔══██╗██╔════╝██║  ██║
-                   ╚████╔╝ ███████║███████╗███████║
-                    ╚██╔╝  ██╔══██║╚════██║██╔══██║
-                     ██║   ██║  ██║███████║██║  ██║
-                     ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
-
+                  ██╗   ██╗ █████╗ ███████╗██╗  ██╗                  
+                  ╚██╗ ██╔╝██╔══██╗██╔════╝██║  ██║                  
+                   ╚████╔╝ ███████║███████╗███████║                  
+                    ╚██╔╝  ██╔══██║╚════██║██╔══██║                  
+                     ██║   ██║  ██║███████║██║  ██║                  
+                     ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝                  
+                                                                     
  █████╗ ███╗   ██╗███╗   ██╗ █████╗ ██████╗ ██╗   ██╗██████╗ ███████╗
 ██╔══██╗████╗  ██║████╗  ██║██╔══██╗██╔══██╗██║   ██║██╔══██╗██╔════╝
-███████║██╔██╗ ██║██╔██╗ ██║███████║██████╔╝██║   ██║██████╔╝█████╗
-██╔══██║██║╚██╗██║██║╚██╗██║██╔══██║██╔═══╝ ██║   ██║██╔══██╗██╔══╝
+███████║██╔██╗ ██║██╔██╗ ██║███████║██████╔╝██║   ██║██████╔╝█████╗  
+██╔══██║██║╚██╗██║██║╚██╗██║██╔══██║██╔═══╝ ██║   ██║██╔══██╗██╔══╝  
 ██║  ██║██║ ╚████║██║ ╚████║██║  ██║██║     ╚██████╔╝██║  ██║███████╗
 ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝      ╚═════╝ ╚═╝  ╚═╝╚══════╝
 </pre>
@@ -23,14 +23,22 @@ Open to Werkstudent roles, internships and a Master's thesis (from April 2027) i
 
 </div>
 
-### Projects
+## FlawMark
 
-- **[FlawMark](https://github.com/Yash-Annapure/FlawMark)** · AI-assisted image annotation with SAM 2.1 and DINOv2; 2.9× faster labelling in its timed test. Becoming an open-source tool for defect inspection on production lines.
-- **[Tri-Scout](https://github.com/Yash-Annapure/Tri-Scout)** · Triages dependency vulnerabilities with a trained model; a local LLM agent calls it over MCP.
-- **[TenderFlow](https://github.com/Yash-Annapure/TenderFlow)** · LangGraph agent that drafts tender responses and waits for human review. Q-Hack 2026.
-- **[mcpay](https://github.com/Yash-Annapure/MCP-Marketplace)** · Co-authored payment layer that lets AI agents pay per call for MCP tools.
-- **[Sentinel-1 land cover](https://github.com/Yash-Annapure/Sentinel-1-Radar-Land-Cover-Segmentation)** · Monthly land-cover maps from radar alone; mIoU 0.481 on sites the model never saw.
+<a href="https://github.com/Yash-Annapure/FlawMark"><img src="https://raw.githubusercontent.com/Yash-Annapure/FlawMark/main/docs/figures/proposals_look_everyday.png" width="100%" alt="Objects found and outlined from label names alone, in everyday photos (FlawMark experiment)"></a>
 
-<div align="center">
+An image annotation app where the AI does the slow part. Click an object and SAM 2.1 draws the outline, DINOv2 suggests the label from what you've already saved, and the result exports to COCO or YOLO.
+
+It comes with its own timed test. On 20 everyday photos, labelling with AI help took 9.4 s per object instead of 27.5 s, at the same accuracy. On small industrial defects it needed 2.5× fewer clicks but saved no time. That gap is what I'm working on: I want FlawMark to become an open-source annotation tool for defect inspection on production lines.
+
+## Also built
+
+**[Tri-Scout](https://github.com/Yash-Annapure/Tri-Scout)**: scans lockfiles against NVD, CISA KEV and OSV.dev and triages each match with a trained model instead of dumping a list. A Cline agent on a local Qwen2.5-14B calls it over MCP. 223 tests.
+
+**[TenderFlow](https://github.com/Yash-Annapure/TenderFlow)**: a LangGraph agent drafts each section of a tender response, then stops until a person has reviewed it. Built in two days at Q-Hack 2026.
+
+**[Sentinel-1 land cover](https://github.com/Yash-Annapure/Sentinel-1-Radar-Land-Cover-Segmentation)**: monthly land-cover maps from radar alone, so clouds don't matter. On 14 sites the model never saw, mIoU 0.481.
+
+Smaller ones: [mcpay](https://github.com/Yash-Annapure/MCP-Marketplace) (co-authored; agents pay per call for MCP tools, in USDC on Algorand) · [Market Intelligence Agent](https://github.com/Yash-Annapure/AI-CEO-Strategic-Intelligence-Agent-) (a ReAct agent with 7 tools on a local 3B model) · [Study Advisor](https://github.com/Yash-Annapure/Multi-Agent-RAG-Study-Advisor) (a router over four RAG agents) · [Job Assistant](https://github.com/Yash-Annapure/job-assistant) (CV-to-job matching with Gemini)
+
 <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,react,docker,postgres,supabase,githubactions" alt="Python, PyTorch, scikit-learn, FastAPI, React, Docker, PostgreSQL, Supabase, GitHub Actions">
-</div>
