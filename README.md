@@ -1,24 +1,39 @@
-# 💫 About Me:
-I'm currently working on an AI-powered Job-Assistant which matches your CV to jobs<br>i want to start collaborating on Open-Source projects like Langchain<br>with my new project i am learning JavaScript and React
+# Hi, I'm Yash
 
+M.Sc. student in Applied Data Science and AI at SRH Hochschule Heidelberg (grade 1.7, graduating September 2027). I build LLM agents and the tools around them (RAG, MCP, local model serving), and computer vision apps that measure whether the AI actually saves people time.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yashannapure) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:annapureyash@gmail.com) 
+Open to Werkstudent roles and internships in AI engineering in Germany, and to a company Master's thesis from April 2027.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=flat&logo=streamlit&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=flat&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=flat&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=flat&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Yash-Annapure&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Yash-Annapure&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Yash-Annapure&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Building in the open: FlawMark
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Yash-Annapure&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[FlawMark](https://github.com/Yash-Annapure/FlawMark) is a web app for annotating images with exact outlines while AI models help. Click or drag a box to get an outline (SAM 2.1), get label suggestions learned from your own saved examples (DINOv2), find objects from your label names (Grounding DINO), and export to COCO or YOLO. It runs with Docker on a GPU or a CPU.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Yash-Annapure&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Its built-in timed test compares manual and AI-assisted labelling on your own images. On 20 everyday photos, AI assistance made each object 2.9× faster to label (9.4 s vs 27.5 s) at the same accuracy. On small industrial defects it took 2.5× fewer clicks, but saved no time yet.
 
----
-[![](https://komarev.com/ghpvc/?username=Yash-Annapure&icon=0&color=0)](https://visitcount.itsvg.in)
+The plan is to grow FlawMark into an open-source annotation tool for defect inspection on factory and production lines. Small, faint defects are the hardest case for click-to-outline, so that is where the work goes next. Issues and ideas are welcome.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Selected projects
+
+| Project | What it does |
+|---|---|
+| [Tri-Scout](https://github.com/Yash-Annapure/Tri-Scout) | Scans Python and npm lockfiles against NVD, CISA KEV and OSV.dev, and triages each match with a trained model and SHAP explanations. A coding agent (Cline on a local Qwen2.5-14B served with vLLM) calls it through an MCP server. 223 tests at about 94% coverage; a full scan takes about 3.5 s offline. |
+| [TenderFlow](https://github.com/Yash-Annapure/TenderFlow) | LangGraph agent that drafts tender responses from a pgvector knowledge base and pauses for human review, with state checkpointed in Postgres. The Claude model is chosen per document type, and a three-layer guard blocks unverifiable numbers at ingestion. Built at Q-Hack 2026. |
+| [mcpay](https://github.com/Yash-Annapure/MCP-Marketplace) | Co-authored payment layer for AI agents: a gateway that puts any MCP server behind x402 payments (USDC on Algorand), agent-side spend caps, Ed25519 attestation, and a Claude agent demo that finds and pays for tools. |
+| [Sentinel-1 land cover](https://github.com/Yash-Annapure/Sentinel-1-Radar-Land-Cover-Segmentation) | U-Net (ResNet-50) that turns Sentinel-1 radar into twelve monthly land-cover maps. mIoU 0.481 on 14 holdout sites it never saw; dataset and weights on Hugging Face. |
+| [Market Intelligence Agent](https://github.com/Yash-Annapure/AI-CEO-Strategic-Intelligence-Agent-) | LangGraph ReAct agent with 7 tools on a local Qwen2.5-3B (Ollama), working over news and Reddit data in ChromaDB, with sentiment and topic classification and a Streamlit dashboard. |
+
+Also: [Multi-Agent RAG Study Advisor](https://github.com/Yash-Annapure/Multi-Agent-RAG-Study-Advisor) (a router over four RAG agents, each answering from its own documents) and [Job Assistant](https://github.com/Yash-Annapure/job-assistant) (FastAPI, React and Gemini, with a hybrid CV-to-job match score).
+
+## Now
+
+- Deutsche Bank-affiliated case study at SRH Hochschule Heidelberg: fine-tuning a DeepSeek model on 164 SAS-to-Python examples, checking LLM output against Knowledge Graphs, and serving with vLLM (hard tasks down from about 140 s to 20 s).
+- Cloud Computing course project: 19.4 million US flight records loaded into Google Cloud Storage and BigQuery.
+- Learning Databricks, and German (A2).
+
+## Tools
+
+Python, SQL, JavaScript · LangGraph, LangChain, FastAPI, React, Streamlit · PyTorch, scikit-learn, NumPy · vLLM, Ollama, Hugging Face · PostgreSQL, pgvector, ChromaDB, Supabase · Docker, GitHub Actions, BigQuery, Google Cloud Storage
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/yashannapure/) · annapureyash@gmail.com
