@@ -1,39 +1,43 @@
-# Hi, I'm Yash
+# Yash Annapure
 
-M.Sc. student in Applied Data Science and AI at SRH Hochschule Heidelberg (grade 1.7, graduating September 2027). I build LLM agents and the tools around them (RAG, MCP, local model serving), and computer vision apps that measure whether the AI actually saves people time.
+I'm in the third semester of an M.Sc. in Applied Data Science and AI at SRH Hochschule Heidelberg. I build LLM agents that keep a person in the loop, and then I test whether their output holds up. A lot of it runs on local models (vLLM, Ollama), and three of my projects talk to their tools over MCP.
 
-Open to Werkstudent roles and internships in AI engineering in Germany, and to a company Master's thesis from April 2027.
+Looking for a Werkstudent role or internship in Germany, or a company Master's thesis from April 2027.
 
-## Building in the open: FlawMark
+[LinkedIn](https://www.linkedin.com/in/yashannapure/) · [Hugging Face](https://huggingface.co/YashAnnapure) · annapureyash@gmail.com
 
-[FlawMark](https://github.com/Yash-Annapure/FlawMark) is a web app for annotating images with exact outlines while AI models help. Click or drag a box to get an outline (SAM 2.1), get label suggestions learned from your own saved examples (DINOv2), find objects from your label names (Grounding DINO), and export to COCO or YOLO. It runs with Docker on a GPU or a CPU.
+## FlawMark
 
-Its built-in timed test compares manual and AI-assisted labelling on your own images. On 20 everyday photos, AI assistance made each object 2.9× faster to label (9.4 s vs 27.5 s) at the same accuracy. On small industrial defects it took 2.5× fewer clicks, but saved no time yet.
+<a href="https://github.com/Yash-Annapure/FlawMark"><img src="https://raw.githubusercontent.com/Yash-Annapure/FlawMark/main/docs/figures/proposals_look_everyday.png" width="100%" alt="Objects found and outlined from label names alone, in everyday photos (FlawMark experiment)"></a>
 
-The plan is to grow FlawMark into an open-source annotation tool for defect inspection on factory and production lines. Small, faint defects are the hardest case for click-to-outline, so that is where the work goes next. Issues and ideas are welcome.
+An image annotation app where the AI does the slow part. Click an object and SAM 2.1 draws the outline, DINOv2 suggests the label from what you've already saved, and the result exports to COCO or YOLO.
 
-## Selected projects
+It comes with its own timed test. On 20 everyday photos, labelling with AI help took 9.4 s per object instead of 27.5 s, at the same accuracy. On small industrial defects it needed 2.5× fewer clicks but saved no time. That gap is what I'm working on: I want FlawMark to become an open-source annotation tool for defect inspection on production lines.
 
-| Project | What it does |
-|---|---|
-| [Tri-Scout](https://github.com/Yash-Annapure/Tri-Scout) | Scans Python and npm lockfiles against NVD, CISA KEV and OSV.dev, and triages each match with a trained model and SHAP explanations. A coding agent (Cline on a local Qwen2.5-14B served with vLLM) calls it through an MCP server. 223 tests at about 94% coverage; a full scan takes about 3.5 s offline. |
-| [TenderFlow](https://github.com/Yash-Annapure/TenderFlow) | LangGraph agent that drafts tender responses from a pgvector knowledge base and pauses for human review, with state checkpointed in Postgres. The Claude model is chosen per document type, and a three-layer guard blocks unverifiable numbers at ingestion. Built at Q-Hack 2026. |
-| [mcpay](https://github.com/Yash-Annapure/MCP-Marketplace) | Co-authored payment layer for AI agents: a gateway that puts any MCP server behind x402 payments (USDC on Algorand), agent-side spend caps, Ed25519 attestation, and a Claude agent demo that finds and pays for tools. |
-| [Sentinel-1 land cover](https://github.com/Yash-Annapure/Sentinel-1-Radar-Land-Cover-Segmentation) | U-Net (ResNet-50) that turns Sentinel-1 radar into twelve monthly land-cover maps. mIoU 0.481 on 14 holdout sites it never saw; dataset and weights on Hugging Face. |
-| [Market Intelligence Agent](https://github.com/Yash-Annapure/AI-CEO-Strategic-Intelligence-Agent-) | LangGraph ReAct agent with 7 tools on a local Qwen2.5-3B (Ollama), working over news and Reddit data in ChromaDB, with sentiment and topic classification and a Streamlit dashboard. |
+## Also built
 
-Also: [Multi-Agent RAG Study Advisor](https://github.com/Yash-Annapure/Multi-Agent-RAG-Study-Advisor) (a router over four RAG agents, each answering from its own documents) and [Job Assistant](https://github.com/Yash-Annapure/job-assistant) (FastAPI, React and Gemini, with a hybrid CV-to-job match score).
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Yash-Annapure/Tri-Scout"><img src="https://raw.githubusercontent.com/Yash-Annapure/Tri-Scout/main/Project_Documentation/Cline_2.png" width="100%" alt="A Cline agent calling Tri-Scout over MCP"></a>
+<p><b><a href="https://github.com/Yash-Annapure/Tri-Scout">Tri-Scout</a></b><br>
+Scans lockfiles against NVD, CISA KEV and OSV.dev and triages each match with a trained model instead of dumping a list. A Cline agent on a local Qwen2.5-14B calls it over MCP. 223 tests.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Yash-Annapure/TenderFlow"><img src="https://github.com/user-attachments/assets/408d0256-35f7-41f5-8cf3-1deebe30c329" width="100%" alt="TenderFlow review screen with confidence scores and gap flags"></a>
+<p><b><a href="https://github.com/Yash-Annapure/TenderFlow">TenderFlow</a></b><br>
+A LangGraph agent drafts each section of a tender response, then stops until a person has reviewed it. Built in two days at Q-Hack 2026.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<a href="https://github.com/Yash-Annapure/Sentinel-1-Radar-Land-Cover-Segmentation"><img src="https://raw.githubusercontent.com/Yash-Annapure/Sentinel-1-Radar-Land-Cover-Segmentation/main/docs/figures/fig8b_kakhovka_strip.png" width="100%" alt="The Kakhovka reservoir draining after the dam was destroyed in June 2023, mapped from radar alone"></a>
+<p><b><a href="https://github.com/Yash-Annapure/Sentinel-1-Radar-Land-Cover-Segmentation">Sentinel-1 land cover</a></b><br>
+Monthly land-cover maps from radar alone, so clouds don't matter. Above: the Kakhovka reservoir draining after the dam was destroyed in June 2023. On 14 sites the model never saw, mIoU 0.481.</p>
+</td>
+</tr>
+</table>
 
-## Now
+Smaller ones: [mcpay](https://github.com/Yash-Annapure/MCP-Marketplace) (co-authored; agents pay per call for MCP tools, in USDC on Algorand) · [Market Intelligence Agent](https://github.com/Yash-Annapure/AI-CEO-Strategic-Intelligence-Agent-) (a ReAct agent with 7 tools on a local 3B model) · [Study Advisor](https://github.com/Yash-Annapure/Multi-Agent-RAG-Study-Advisor) (a router over four RAG agents) · [Job Assistant](https://github.com/Yash-Annapure/job-assistant) (CV-to-job matching with Gemini)
 
-- Deutsche Bank-affiliated case study at SRH Hochschule Heidelberg: fine-tuning a DeepSeek model on 164 SAS-to-Python examples, checking LLM output against Knowledge Graphs, and serving with vLLM (hard tasks down from about 140 s to 20 s).
-- Cloud Computing course project: 19.4 million US flight records loaded into Google Cloud Storage and BigQuery.
-- Learning Databricks, and German (A2).
-
-## Tools
-
-Python, SQL, JavaScript · LangGraph, LangChain, FastAPI, React, Streamlit · PyTorch, scikit-learn, NumPy · vLLM, Ollama, Hugging Face · PostgreSQL, pgvector, ChromaDB, Supabase · Docker, GitHub Actions, BigQuery, Google Cloud Storage
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/yashannapure/) · annapureyash@gmail.com
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,react,docker,postgres,supabase,githubactions" alt="Python, PyTorch, scikit-learn, FastAPI, React, Docker, PostgreSQL, Supabase, GitHub Actions">
