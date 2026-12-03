@@ -1,16 +1,16 @@
 <div align="center">
 <pre>
-                  ██╗   ██╗ █████╗ ███████╗██╗  ██╗                  
-                  ╚██╗ ██╔╝██╔══██╗██╔════╝██║  ██║                  
-                   ╚████╔╝ ███████║███████╗███████║                  
-                    ╚██╔╝  ██╔══██║╚════██║██╔══██║                  
-                     ██║   ██║  ██║███████║██║  ██║                  
-                     ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝                  
-                                                                     
+                  ██╗   ██╗ █████╗ ███████╗██╗  ██╗&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                  ╚██╗ ██╔╝██╔══██╗██╔════╝██║  ██║&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                   ╚████╔╝ ███████║███████╗███████║&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    ╚██╔╝  ██╔══██║╚════██║██╔══██║&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                     ██║   ██║  ██║███████║██║  ██║&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                     ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
  █████╗ ███╗   ██╗███╗   ██╗ █████╗ ██████╗ ██╗   ██╗██████╗ ███████╗
 ██╔══██╗████╗  ██║████╗  ██║██╔══██╗██╔══██╗██║   ██║██╔══██╗██╔════╝
-███████║██╔██╗ ██║██╔██╗ ██║███████║██████╔╝██║   ██║██████╔╝█████╗  
-██╔══██║██║╚██╗██║██║╚██╗██║██╔══██║██╔═══╝ ██║   ██║██╔══██╗██╔══╝  
+███████║██╔██╗ ██║██╔██╗ ██║███████║██████╔╝██║   ██║██████╔╝█████╗&nbsp;&nbsp;
+██╔══██║██║╚██╗██║██║╚██╗██║██╔══██║██╔═══╝ ██║   ██║██╔══██╗██╔══╝&nbsp;&nbsp;
 ██║  ██║██║ ╚████║██║ ╚████║██║  ██║██║     ╚██████╔╝██║  ██║███████╗
 ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝      ╚═════╝ ╚═╝  ╚═╝╚══════╝
 </pre>
@@ -25,7 +25,6 @@ Open to Werkstudent roles, internships and a Master's thesis (from April 2027) i
 
 ## FlawMark
 
-<a href="https://github.com/Yash-Annapure/FlawMark"><img src="https://raw.githubusercontent.com/Yash-Annapure/FlawMark/main/docs/figures/proposals_look_everyday.png" width="100%" alt="Objects found and outlined from label names alone, in everyday photos (FlawMark experiment)"></a>
 
 An image annotation app where the AI does the slow part. Click an object and SAM 2.1 draws the outline, DINOv2 suggests the label from what you've already saved, and the result exports to COCO or YOLO.
 
